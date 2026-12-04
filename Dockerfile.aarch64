@@ -9,8 +9,6 @@ LABEL maintainer="quietsy"
 
 # title
 ENV TITLE=Obsidian \
-    NO_GAMEPAD=true \
-    NO_DECOR=true \
     PIXELFLUX_WAYLAND=true
 
 RUN \
